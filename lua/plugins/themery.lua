@@ -14,10 +14,10 @@ return {
 				"gruvbox",
 			},
 			livePreview = true,
+		})
 
-			vim.keymap.set("n", "<leader>th", "<cmd>Themery<CR>", {
-				desc = "Themery - Choose theme",
-			}),
+		vim.keymap.set("n", "<leader>th", "<cmd>Themery<CR>", {
+			desc = "Themery - Choose theme",
 		})
 	end,
 }
