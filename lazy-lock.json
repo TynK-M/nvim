@@ -16,7 +16,6 @@
   "nvim-autopairs": { "branch": "master", "commit": "f44225babc62e66ab77e4a9ab3af5223cbe518e4" },
   "nvim-colorizer.lua": { "branch": "master", "commit": "a065833f35a3a7cc3ef137ac88b5381da2ba302e" },
   "nvim-lspconfig": { "branch": "master", "commit": "f8af3741eff36b4034edcf7f624e461ce3e0d055" },
-  "nvim-notify": { "branch": "master", "commit": "8701bece920b38ea289b457f902e2ad184131a5d" },
   "nvim-tree.lua": { "branch": "master", "commit": "017a2e40d926b3a7f6683400696d53a0fdd23a54" },
   "nvim-treesitter": { "branch": "main", "commit": "8ba77e79d8d734ac2184bfee0aaff397d3eb7f49" },
   "nvim-web-devicons": { "branch": "master", "commit": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b" },

@@ -5,7 +5,13 @@ return {
 		dependencies = {
 			"nvim-tree/nvim-web-devicons",
 		},
-		opts = {},
+		config = function()
+			require("bufferline").setup({})
+
+			vim.keymap.set("n", "<Tab>", ":BufferLineCycleNext<CR>", { silent = true })
+			vim.keymap.set("n", "<S-Tab>", ":BufferLineCyclePrev<CR>", { silent = true })
+			vim.keymap.set("n", "<leader>bd", ":bd<CR>", { silent = true })
+		end,
 	},
 
 	-- Better command line, messages and notifications
@@ -14,7 +20,6 @@ return {
 		event = "VeryLazy",
 		dependencies = {
 			"MunifTanjim/nui.nvim",
-			"rcarriga/nvim-notify",
 		},
 		opts = {},
 	},
@@ -45,11 +50,14 @@ return {
 	{
 		"akinsho/toggleterm.nvim",
 		version = "*",
-		cmd = {
-			"ToggleTerm",
-			"ToggleTermToggleAll",
-			"TermExec",
-		},
-		opts = {},
+		config = function()
+			require("toggleterm").setup({
+				size = 15,
+				open_mapping = [[<C-\>]],
+				float_opts = {
+					border = "rounded",
+				},
+			})
+		end,
 	},
 }
