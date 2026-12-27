@@ -1,4 +1,11 @@
 return {
+	-- Statusline
+	{
+		"echasnovski/mini.statusline",
+		version = false,
+		opts = {},
+	},
+
 	-- Buffer tabs
 	{
 		"akinsho/bufferline.nvim",
