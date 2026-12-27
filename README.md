@@ -1,30 +1,87 @@
 # Neovim Config
 
+A modular Neovim configuration built with **Lua**, **Neovim 0.12.2**, and **lazy.nvim**.
+
 ## Setup
 
-- Neovim version: 0.12.2
-- Plugin manager: lazy.nvim
-- Language: Lua
+- **Neovim version:** 0.12.2
+- **Plugin manager:** lazy.nvim
+- **Configuration language:** Lua
 
 ## Plugins
 
-- autopairs (automatic bracket/quote pairing)
-- blink.cmp (fast completion engine for LSP, snippets, and buffer suggestions)
-- bufferline.nvim (buffer tabs UI)
-- nvim-colorizer (highlight color codes directly in files)
-- conform.nvim (formatting pipeline and formatter management)
-- gitsigns.nvim (Git change indicators, hunk navigation, staging, and inline Git actions)
-- lazygit.nvim (Git UI integration inside Neovim)
-- mason.nvim (LSP, formatter, and tool installer)
-- mason-lspconfig.nvim (bridge between Mason and Neovim LSP configuration)
-- noice.nvim (enhanced command line, notifications, and message UI)
-- nvim-tree (file explorer sidebar)
-- nvim-treesitter (advanced syntax parsing and highlighting)
-- render-markdown.nvim (enhanced Markdown rendering)
-- lualine.nvim (customizable statusline)
-- telescope.nvim (fuzzy finder for files, buffers, symbols, commands, and search)
-- themery.nvim (colorscheme manager with live preview and persistence)
-- toggleterm.nvim (terminal management with floating and split terminals)
-- trouble.nvim (diagnostics, LSP references, quickfix, and location list viewer)
-- undotree (visual undo history browser)
-- which-key.nvim (keymap hints popup and shortcut discovery)
+### Completion
+
+- **blink.cmp** - Fast completion engine for LSP, snippets, and buffer suggestions.
+
+### Editing
+
+- **nvim-autopairs** - Automatic bracket and quote pairing.
+- **nvim-colorizer.lua** - Highlights color codes directly in files.
+- **render-markdown.nvim** - Enhanced Markdown rendering.
+- **which-key.nvim** - Keymap hints and shortcut discovery.
+- **undotree** - Visual undo history browser.
+
+### Git
+
+- **gitsigns.nvim** - Git change indicators, hunk navigation, staging, and inline Git actions.
+- **lazygit.nvim** - LazyGit integration inside Neovim.
+
+### LSP & Formatting
+
+- **mason.nvim** - LSP server and development tool installer.
+- **mason-lspconfig.nvim** - Integration between Mason and Neovim's LSP configuration.
+- **conform.nvim** - Formatting pipeline and formatter management.
+
+### Navigation & Diagnostics
+
+- **telescope.nvim** - Fuzzy finder for files, buffers, symbols, commands, and search.
+- **trouble.nvim** - Diagnostics, LSP references, quickfix, and location list viewer.
+
+### UI
+
+- **bufferline.nvim** - Buffer tabs interface.
+- **noice.nvim** - Enhanced command line, notifications, and message UI.
+- **nvim-tree** - File explorer sidebar.
+- **mini.statusline** - Lightweight statusline.
+- **toggleterm.nvim** - Terminal management with floating and split terminals.
+
+### Themes
+
+- **catppuccin** - Colorscheme.
+- **gruvbox.nvim** - Colorscheme.
+- **themery.nvim** - Colorscheme manager with live preview.
+
+### Syntax
+
+- **nvim-treesitter** - Advanced syntax parsing, highlighting, and language support.
+
+## Structure
+
+```text
+nvim/
+├── init.lua
+└── lua/
+    ├── config/
+    │   ├── lazy.lua
+    │   ├── options.lua
+    │   └── keymaps.lua
+    └── plugins/
+        ├── blink.lua
+        ├── conform.lua
+        ├── editor.lua
+        ├── git.lua
+        ├── lsp.lua
+        ├── nvim-treesitter.lua
+        ├── telescope.lua
+        ├── themery.lua
+        ├── trouble.lua
+        └── ui.lua
+```
+
+## Requirements
+
+- Neovim 0.12.2
+- Git
+- A terminal with true-color support
+- A C compiler and `make` for native plugin builds, such as Telescope's FZF extension (if enabled).
