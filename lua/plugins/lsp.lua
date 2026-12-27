@@ -1,12 +1,16 @@
 return {
-	"williamboman/mason-lspconfig.nvim",
+	"mason-org/mason-lspconfig.nvim",
 
 	dependencies = {
-		{ "mason-org/mason.nvim", opts = {} },
+		{
+			"mason-org/mason.nvim",
+			opts = {},
+		},
 		"neovim/nvim-lspconfig",
 	},
 
 	config = function()
+		-- Rust Analyzer configuration
 		vim.lsp.config("rust_analyzer", {
 			settings = {
 				["rust-analyzer"] = {
@@ -20,6 +24,7 @@ return {
 			},
 		})
 
+		-- Mason-LSPConfig
 		require("mason-lspconfig").setup({
 			ensure_installed = {
 				"lua_ls",
