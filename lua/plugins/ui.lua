@@ -50,7 +50,12 @@ return {
 		dependencies = {
 			"nvim-tree/nvim-web-devicons",
 		},
-		opts = {},
+		opts = {
+			git = {
+				enable = true,
+				ignore = false,
+			},
+		},
 	},
 
 	-- Terminal management
