@@ -53,3 +53,6 @@ vim.opt.termguicolors = true
 vim.diagnostic.config({
 	virtual_text = true,
 })
+
+-- Remove swap files
+vim.opt.swapfile = false
